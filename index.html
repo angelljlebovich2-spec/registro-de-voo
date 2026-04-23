@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyControl - Painel de Operações</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>✈️ SkyControl</h1>
+            <p>Gerenciamento de Fluxo Aéreo</p>
+        </header>
+
+        <main class="panel">
+            <div class="form-group">
+                <label>Código do Voo</label>
+                <input type="text" id="codVoo" placeholder="Ex: G3-1234">
+            </div>
+
+            <div class="route-group">
+                <div class="form-group">
+                    <label>Origem</label>
+                    <input type="text" id="origemVoo" placeholder="Cidade A">
+                </div>
+                <div class="arrow">➔</div>
+                <div class="form-group">
+                    <label>Destino</label>
+                    <input type="text" id="destinoVoo" placeholder="Cidade B">
+                </div>
+            </div>
+            
+            <button id="btnRegistrar">Registrar Novo Voo</button>
+
+            <div id="avisoSistema" class="status-box">Aguardando comando...</div>
+        </main>
+    </div>
+
+    <script type="module" src="painel.js"></script>
+</body>
+</html>
